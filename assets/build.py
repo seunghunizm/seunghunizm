@@ -1,11 +1,9 @@
-"""Generates the light/dark SVG assets used by README.md.
-
-Run from the repo root:  python assets/build.py
-"""
+# makes the light + dark svg images for the README
+# run it from the repo root: python assets/build.py
 from pathlib import Path
 
-OUT = Path(__file__).parent / "v2"  # bump the folder when assets change, so GitHub drops cached images
-W = 830  # GitHub README content width
+OUT = Path(__file__).parent / "v2"  # change the folder name whenever the images change, otherwise github keeps showing the old cached ones
+W = 830  # how wide the README content area is on github
 
 SERIF = "'Iowan Old Style','Charter','Georgia','Times New Roman',serif"
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif"
@@ -52,7 +50,7 @@ def delay(s):
 # ---------------------------------------------------------------- header
 def header(t):
     h = 300
-    # A design-tool selection frame that draws itself around the name.
+    # the figma-style selection box that animates around my name
     bx, by, bw, bh = 52, 96, 516, 96
     per = 2 * (bw + bh)
     handles = "".join(
