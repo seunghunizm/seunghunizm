@@ -9,9 +9,9 @@
 
 <p>
 🎨 Currently focused on <b>UI/UX and front-end</b> — designing and building clean, intuitive interfaces with React, TypeScript and Tailwind.<br>
-⚙️ Grounded in low-level systems: Linux kernel programming, eBPF, bare-metal ARM, and CPU design in Verilog.<br>
-🧠 Hands-on with deep learning and computer vision, from neural networks built from scratch to real-time vision pipelines.<br>
-🖥️ Also explored 3D graphics in C++ (Direct3D 11, OpenGL ES) and security — web vulnerabilities, memory exploits, and fuzzing.
+⚙️ Curious about what's under the hood: the Linux kernel, eBPF, bare-metal ARM and a CPU in Verilog, explored one project at a time.<br>
+🧠 Learning how machines learn: neural networks built from scratch, and vision pipelines that run in real time.<br>
+🖥️ Also explored 3D graphics in C++ (Direct3D 11, OpenGL ES) and security: web vulnerabilities, memory exploits, and fuzzing.
 </p>
 
 <br>
@@ -43,11 +43,8 @@
 <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="44" height="44">
 <img src="https://skillicons.dev/icons?i=py" alt="Python" title="Python" width="44" height="44">
 <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" width="44" height="44">
-<img src="https://skillicons.dev/icons?i=scala" alt="Scala" title="Scala" width="44" height="44">
-<img src="https://skillicons.dev/icons?i=verilog" alt="Verilog" title="Verilog" width="44" height="44">
 <img src="https://skillicons.dev/icons?i=html" alt="HTML" title="HTML" width="44" height="44">
 <img src="https://skillicons.dev/icons?i=css" alt="CSS" title="CSS" width="44" height="44">
-<img src="https://skillicons.dev/icons?i=bash" alt="Bash" title="Bash" width="44" height="44">
 
 <br><br>
 
@@ -59,8 +56,6 @@
 <img src="https://skillicons.dev/icons?i=flask" alt="Flask" title="Flask" width="44" height="44">
 <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" title="PyTorch" width="44" height="44">
 <img src="https://skillicons.dev/icons?i=tensorflow" alt="TensorFlow" title="TensorFlow" width="44" height="44">
-<img src="https://skillicons.dev/icons?i=sklearn" alt="scikit-learn" title="scikit-learn" width="44" height="44">
-<img src="https://skillicons.dev/icons?i=opencv" alt="OpenCV" title="OpenCV" width="44" height="44">
 
 <br><br>
 
